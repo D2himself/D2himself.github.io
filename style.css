@@ -1,0 +1,95 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1c1c1c;
+  --muted: #57606a;
+  --accent: #0b5fa5;
+  --rule: #e3e6ea;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171b;
+    --text: #e8e8e8;
+    --muted: #9aa4af;
+    --accent: #82b8e8;
+    --rule: #2b3138;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem 4rem;
+  max-width: 42rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a {
+  color: var(--accent);
+}
+
+header h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.identity {
+  margin: 0 0 1.1rem;
+  color: var(--muted);
+}
+
+nav a {
+  margin-right: 1.1rem;
+}
+
+h2 {
+  margin: 2.4rem 0 0.9rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--rule);
+  font-size: 1.15rem;
+}
+
+.projects {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.projects li {
+  margin-bottom: 1.3rem;
+}
+
+.projects h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.projects p {
+  margin: 0.3rem 0 0;
+}
+
+.earlier {
+  padding-left: 1.2rem;
+}
+
+.earlier li {
+  margin-bottom: 0.45rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.sep {
+  margin: 0 0.5rem;
+}
