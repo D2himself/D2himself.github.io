@@ -1,75 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Omokemi Ayodimeji | Efficient reasoning models</title>
-  <meta name="description" content="Omokemi Ayodimeji. Efficient reasoning models: distilling LLM reasoning into small models under real compute limits.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omokemi Ayodimeji — Machine Learning Engineer</title>
+<meta name="description" content="Omokemi Ayodimeji turns large language models into small, efficient reasoners that run under real compute limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+
+<button id="theme-toggle" class="theme-toggle" aria-label="Switch color theme" aria-pressed="false">Dark</button>
+
+<nav class="section-nav" aria-label="Section navigation">
+  <a href="#story" data-section="story">Story</a>
+  <a href="#language-models" data-section="language-models">Language models</a>
+  <a href="#built-from-scratch" data-section="built-from-scratch">From scratch</a>
+  <a href="#applied-ml" data-section="applied-ml">Applied ML</a>
+  <a href="#foundations" data-section="foundations">Foundations</a>
+</nav>
+
+<main>
+
+  <!-- Opening -->
+  <section class="hero" id="top">
+    <img class="hero-photo" src="assets/headshot.jpg" alt="Omokemi Ayodimeji" width="152" height="152">
     <h1>Omokemi Ayodimeji</h1>
-    <p class="identity">Efficient reasoning models: distilling LLM reasoning into small models under real compute limits.</p>
-    <nav>
+    <p class="role-label">Machine Learning Engineer</p>
+    <p class="tagline">Efficient reasoning models: distilling LLM reasoning into small models under real compute limits.</p>
+
+    <div class="method-tags">
+      <span>Knowledge distillation</span>
+      <span>Small language models</span>
+      <span>Interpretability</span>
+      <span>Parameter-efficient fine-tuning</span>
+    </div>
+
+    <p class="intro">I turn large language models into small, efficient reasoners that run under real compute limits. My evaluations check whether a small model actually reasons, or only imitates the format of an answer. I build on a laptop with no GPU, so efficiency is not a style choice. It is the constraint I design for.</p>
+
+    <div class="credibility-strip">
+      <span>Top of the mathematics department</span>
+      <span>4.05 of 5.00 GPA</span>
+      <span>Teaching ML at CAMLDS</span>
+      <span>Published on Hugging Face</span>
+      <span>Built with PyTorch</span>
+    </div>
+
+    <div class="hero-links">
       <a href="https://github.com/D2himself">GitHub</a>
       <a href="https://www.linkedin.com/in/omokemi-ayodimeji/">LinkedIn</a>
       <a href="mailto:omokemiayodimeji@gmail.com">Email</a>
-    </nav>
-  </header>
-  <main>
-    <section>
-      <p>I turn large language models into small, efficient reasoners that run under real compute limits. I work with knowledge distillation, quantization, and parameter-efficient fine-tuning, and I design evaluations that check whether a small model reasons or only imitates the format of an answer. I build on a laptop with no GPU, so efficiency in my work is not a style choice. It is the constraint I design for.</p>
-    </section>
-    <section>
-      <h2>Current work</h2>
-      <ul class="projects">
-        <li>
-          <h3><a href="https://github.com/D2himself/hop-specialist">hop-specialist</a></h3>
-          <p>Distilling first-hop reasoning from a GPT-4o teacher into a 270M Gemma-3 small language model for modular multi-hop question answering.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/D2himself/ai-triage-system">ai-triage-system</a></h3>
-          <p>A failure-aware support triage system where the LLM proposes and a deterministic policy engine decides.</p>
-        </li>
-      </ul>
-    </section>
-    <section>
-      <h2>Built from scratch</h2>
-      <ul class="projects">
-        <li>
-          <h3><a href="https://github.com/D2himself/TinyGPT">TinyGPT</a></h3>
-          <p>A GPT-style transformer implemented from scratch, inspired by Karpathy's nanoGPT.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/D2himself/mlp-from-scratch">mlp-from-scratch</a></h3>
-          <p>A full neural network pipeline in raw Python. It covers tensors, autograd, modules, optimizers, and the training loop, and it mirrors the PyTorch and fastai APIs.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/D2himself/real_vs_fake_face">real_vs_fake_face</a></h3>
-          <p>A ResNet transfer learning classifier that flags real versus AI-generated faces, deployed on Hugging Face Spaces with Gradio.</p>
-        </li>
-      </ul>
-    </section>
-    <section>
-      <h2>Earlier work</h2>
-      <p>Before the ML work, I did data analysis. These projects are from that period.</p>
-      <ul class="earlier">
-        <li><a href="https://github.com/D2himself/covid19/blob/main/SQLQuery1%20PortfolioProject.sql">COVID-19 data exploration and cleaning with SQL</a></li>
-        <li><a href="https://github.com/D2himself/Bike-Buyers-analysis-with-Excel">Bike buyers analysis with Excel</a></li>
-        <li><a href="https://www.kaggle.com/code/ayodimeji/exploratory-data-analysis">Roller coaster exploratory data analysis in Python</a></li>
-        <li><a href="https://github.com/D2himself/working-with-coinmarket-API">Cryptocurrency market analysis with the CoinMarket API</a></li>
-        <li><a href="https://github.com/D2himself/Amazon-web-scrapping-">Web scraping Amazon price and rating data</a></li>
-        <li><a href="https://github.com/D2himself/Airline-Analysis">Airline pricing analysis</a></li>
-        <li><a href="https://github.com/D2himself/Biodiversity/blob/main/biodiversity_starter/biodiversity.ipynb">Biodiversity analysis, my first project</a></li>
-      </ul>
-    </section>
-  </main>
-  <footer>
-    <p>I also teach machine learning to working professionals at CAMLDS.</p>
-    <p>
-      <a href="mailto:omokemiayodimeji@gmail.com">omokemiayodimeji@gmail.com</a><span class="sep">&middot;</span><a href="https://github.com/D2himself">GitHub</a><span class="sep">&middot;</span><a href="https://www.linkedin.com/in/omokemi-ayodimeji/">LinkedIn</a><span class="sep">&middot;</span>Lagos, Nigeria
-    </p>
-  </footer>
+    </div>
+  </section>
+
+  <!-- Featured work band -->
+  <section class="featured" aria-label="Featured work">
+    <p class="eyebrow">Featured work</p>
+    <div class="featured-grid">
+      <a class="featured-card" href="#language-models">
+        <span class="featured-title">Reasoning distillation</span>
+        <span class="featured-blurb">A 270M model learns first-hop reasoning from a GPT-4o teacher.</span>
+      </a>
+      <a class="featured-card" href="#built-from-scratch">
+        <span class="featured-title">A transformer from scratch</span>
+        <span class="featured-blurb">A GPT-style transformer, built and trained by hand.</span>
+      </a>
+      <a class="featured-card" href="#language-models">
+        <span class="featured-title">Failure-aware AI triage</span>
+        <span class="featured-blurb">An LLM proposes, a deterministic policy engine decides.</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="story" id="story">
+    <h2>Why I check my own work</h2>
+
+    <p>I studied mathematics at Olabisi Onabanjo University. The ASUU strike and COVID delayed my degree by about two years, and I finished top of my department with a 4.05 out of 5.00 CGPA. My final-year thesis applied two methods, the Adomian decomposition method and the Sumudu variational iteration method, to solve nonlinear delay differential equations, and compared both against the exact solution to see which one converged faster. Measuring whether a method actually works, rather than assuming it does, started there.</p>
+
+    <p>I got my first laptop in 2022 and was new to computers. I taught myself to program, and picked up Python and then Scilab quickly enough that classmates asked me to turn the mathematics in their final-year projects into working code. Learning a tool and putting it to work on a real problem within weeks became normal for me.</p>
+
+    <p>Those early projects deepened the habit. On a customer churn model I used SHAP and LIME to see why the model flagged each customer, not only how often it was right. On the New York City taxi fare competition on Kaggle I kept measuring until the error came down. Explaining a result and measuring it runs under everything I do.</p>
+
+    <p class="pull-quote">I built a model that could accurately identify AI-generated faces, but I could not explain why it made specific decisions. That is what turned me toward reasoning and interpretability.</p>
+
+    <p>I do not trust a tool until I understand what is inside it. Before I fine-tuned a model, I rebuilt a PyTorch-like autograd engine in raw Python. Then I built a GPT-style transformer from scratch, to understand it end to end.</p>
+
+    <p>That is where I am now. I turn large language models into small, efficient reasoners that run under real compute limits.</p>
+  </section>
+
+  <!-- Language models -->
+  <section class="project-group" id="language-models">
+    <h2>Language models, where I am now</h2>
+    <div class="card-row">
+      <article class="project-card">
+        <span class="project-title">Reasoning distillation</span>
+        <span class="project-name">hop-specialist</span>
+        <p>First-hop reasoning tends to be lost when a large teacher is distilled into a small model. A 270M Gemma-3 model learns first-hop reasoning from a GPT-4o teacher, for modular multi-hop question answering.</p>
+        <a class="repo-link" href="https://github.com/D2himself/hop-specialist">View repo &#8594;</a>
+      </article>
+      <article class="project-card">
+        <span class="project-title">Failure-aware AI triage</span>
+        <span class="project-name">ai-triage-system</span>
+        <p>The LLM proposes a support triage decision and a deterministic policy engine decides, so mistakes are caught before they reach a customer.</p>
+        <a class="repo-link" href="https://github.com/D2himself/ai-triage-system">View repo &#8594;</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Built from scratch -->
+  <section class="project-group" id="built-from-scratch">
+    <h2>Deep learning, built from scratch</h2>
+    <div class="card-row">
+      <article class="project-card">
+        <span class="project-title">A neural network from scratch</span>
+        <span class="project-name">mlp-from-scratch</span>
+        <p>Tensors, autograd, modules, optimizers, and the training loop, in raw Python.</p>
+        <a class="repo-link" href="https://github.com/D2himself/mlp-from-scratch">View repo &#8594;</a>
+      </article>
+      <article class="project-card">
+        <span class="project-title">A transformer from scratch</span>
+        <span class="project-name">TinyGPT</span>
+        <p>A GPT-style transformer built from scratch, 14.4M parameters, attention implemented by hand.</p>
+        <a class="repo-link" href="https://github.com/D2himself/TinyGPT">View repo &#8594;</a>
+      </article>
+      <article class="project-card">
+        <span class="project-title">Real versus AI-generated faces</span>
+        <span class="project-name">real_vs_fake_face</span>
+        <p>A ResNet transfer-learning classifier, deployed on Hugging Face Spaces.</p>
+        <div class="repo-links">
+          <a class="repo-link" href="https://github.com/D2himself/real_vs_fake_face">View repo &#8594;</a>
+          <a class="repo-link" href="https://huggingface.co/spaces/Omokemi/real_vs_face_face">Try it &#8594;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Applied machine learning -->
+  <section class="project-group" id="applied-ml">
+    <h2>Applied machine learning</h2>
+    <div class="card-row">
+      <article class="project-card">
+        <span class="project-title">Customer churn, explained</span>
+        <span class="project-name">Customer_Churn_prediction</span>
+        <p>SHAP and LIME explain why each customer was flagged, not only how often the model was right. ROC AUC about 0.86.</p>
+        <a class="repo-link" href="https://github.com/D2himself/Customer_Churn_prediction">View repo &#8594;</a>
+      </article>
+      <article class="project-card">
+        <span class="project-title">Taxi fare prediction at scale</span>
+        <span class="project-name">New York taxi fare</span>
+        <p>Gradient boosting with distance-based feature engineering on a 55-million-row Kaggle dataset. About 3.0 RMSE on the leaderboard.</p>
+        <a class="repo-link" href="https://github.com/D2himself/nyc-taxi-fare">View repo &#8594;</a>
+      </article>
+    </div>
+    <div class="compact-list">
+      <a class="compact-row" href="https://github.com/D2himself/SuperStore-Sales">
+        <span class="compact-title">Sales forecasting</span>
+        <span>A 12-month forecast with SARIMAX and exponential smoothing. About 20 percent MAPE.</span>
+      </a>
+      <a class="compact-row" href="https://github.com/D2himself/magic-gamma-telescope">
+        <span class="compact-title">Gamma-ray signal classification</span>
+        <span>A tuned neural network, about 0.88 accuracy.</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Data and analytics foundations -->
+  <section class="foundations" id="foundations">
+    <h2>Data and analytics foundations</h2>
+    <p class="foundations-intro">Before the ML work, I built my foundation in data.</p>
+    <div class="foundations-list">
+      <a href="https://github.com/D2himself/covid19/blob/main/SQLQuery1%20PortfolioProject.sql">COVID-19 data exploration and cleaning with SQL</a>
+      <a href="https://github.com/D2himself/Bike-Buyers-analysis-with-Excel">Bike buyers analysis with Excel</a>
+      <a href="https://www.kaggle.com/code/ayodimeji/exploratory-data-analysis">Roller coaster exploratory data analysis in Python</a>
+      <a href="https://github.com/D2himself/working-with-coinmarket-API">Cryptocurrency market analysis with the CoinMarket API</a>
+      <a href="https://github.com/D2himself/Amazon-web-scrapping-">Web scraping Amazon price and rating data</a>
+      <a href="https://github.com/D2himself/Airline-Analysis">Airline pricing analysis</a>
+      <a href="https://github.com/D2himself/Biodiversity/blob/main/biodiversity_starter/biodiversity.ipynb">Biodiversity analysis, my first project</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <a href="mailto:omokemiayodimeji@gmail.com">omokemiayodimeji@gmail.com</a>
+    <span>&middot;</span>
+    <a href="https://github.com/D2himself">GitHub</a>
+    <span>&middot;</span>
+    <a href="https://www.linkedin.com/in/omokemi-ayodimeji/">LinkedIn</a>
+    <span>&middot;</span>
+    <span>Lagos, Nigeria</span>
+  </div>
+</footer>
+
+<a href="#top" id="back-to-top" class="back-to-top" aria-label="Back to top">&#8593;</a>
+
+<script src="main.js"></script>
 </body>
 </html>
