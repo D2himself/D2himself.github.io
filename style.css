@@ -464,6 +464,65 @@ h1, h2 {
   font-weight: 500;
 }
 
+/* Writing */
+
+.writing {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 28px 88px;
+}
+
+.writing h2 {
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 14px;
+}
+
+.writing-intro {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--fg-muted);
+  margin: 0 0 12px;
+}
+
+.writing-list {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.writing-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 16px;
+  padding: 16px 0;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.writing-title {
+  font: 500 19px/1.4 'Newsreader', serif;
+  color: var(--fg);
+}
+
+.writing-row time {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--fg-muted);
+  white-space: nowrap;
+}
+
+.writing-summary {
+  grid-column: 1 / -1;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--fg-muted);
+}
+
+.writing-row:hover .writing-title {
+  color: var(--accent);
+}
+
 /* Foundations */
 
 .foundations {
@@ -564,8 +623,13 @@ footer {
     padding: 0 20px 64px;
   }
 
-  .foundations {
+  .foundations,
+  .writing {
     padding: 0 20px 64px;
+  }
+
+  .writing-row {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .back-to-top {
